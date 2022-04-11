@@ -4,6 +4,9 @@
 The Workstation machines are running Microsoft Windows Server 2016 or later (64-bit). These are used as ADDS Servers for the environment, managed by mgmt1.
 
 ### Configuration
+Firstly, it was necessary to create a new domain via powershell and add a domain admin user. 
+ 
+
 Config was done through the use of the `sconfig` command and navigating to the **Network Settings**.  
 ![image](https://user-images.githubusercontent.com/71229951/162787226-68b06c52-fa3f-43ad-89e7-94a4c102fe1f.png)  
 ![image](https://user-images.githubusercontent.com/71229951/162787511-525bd80a-2d39-44a2-a052-70a91bad9ac6.png)  
@@ -29,7 +32,6 @@ After this, all that was necessary was to update the other boxes so that their s
 
 
 
-Command for adding domain user: `New-ADUser -Name "[username]" -Accountpassword (Read-Host -AsSecureString "AccountPassword") -Enabled $true`  
-Command for adding Domain Admin: `Add-ADGroupMember -Identity "Domain Admins" -Members [username]` 
+
 
 
