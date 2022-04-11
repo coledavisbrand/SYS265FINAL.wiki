@@ -14,34 +14,3 @@
 | util  | 17.16.1.15  |  Util  |
 | w1  | 17.16.1.21  |  Workstation  |
 | w2  | 17.16.1.22  |  Workstation  |
-
-
-
-
-# fw
-### System Information
-
-### Config
-
-### Other
-
-# dc1 & dc2
-### System Information
-
-### Config
-
-### Other
-
-# mgmt1
-### System Information
-
-### Config
-
-### Other
-
-# wks1 & wks2
-### System Information
-
-### Config
-
-### Other
