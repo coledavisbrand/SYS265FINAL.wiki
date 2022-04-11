@@ -1,4 +1,4 @@
-## System Information
+### System Information
 fw is a FreeBSD 12.2 machine running pfSense 2.4.5
 ### Configuration
 Start by wiring fw with 2 network adapters, 1 for WAN and one for LAN. The pfSense homepage should look like this once the following steps are complete:
