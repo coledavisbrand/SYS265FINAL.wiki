@@ -1,7 +1,7 @@
 # Introduction and Networking
 | Box  | IP | Description  |
 | ------------- | ------------- | ------------- |
-| [dc1](https://github.com/coledavisbrand/SYS265FINAL/wiki/dc1-&-dc2  | 17.16.1.12  |  DNS 1  |
+| [dc1](https://github.com/coledavisbrand/SYS265FINAL/wiki/dc1-&-dc2)  | 17.16.1.12  |  DNS 1  |
 | dc2  | 17.16.1.13  |  DNS 2 (Redundancy)  |
 | dfs1  | 17.16.1.24  |  DFS 1  |
 | dfs2  | 17.16.1.25  |  DFS 2 (Redundancy)  |
