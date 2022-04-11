@@ -1,4 +1,3 @@
-# fw
 ## System Information
 fw is a FreeBSD 12.2 machine running pfSense 2.4.5
 ### Configuration
