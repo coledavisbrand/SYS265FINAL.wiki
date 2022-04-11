@@ -1,5 +1,7 @@
-Video [link](https://drive.google.com/file/d/1AkquE1nRdZhSO42pZvnYzWsv9HKtiDXc/view)demonstrating:  
+Video [link](https://drive.google.com/file/d/1AkquE1nRdZhSO42pZvnYzWsv9HKtiDXc/view) demonstrating:  
 * Routing Works  
 * Domain Users are created  
 * Domain Joined wks1 & wks 2  
 * Redundant ADDS  
+
+*We also tested (not included in video), that with dc1 DOWN, we were still able to create a domain user and log into a workstation with it. This proves that AD domain services are also redundant.  
