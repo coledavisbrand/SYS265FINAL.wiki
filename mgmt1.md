@@ -12,3 +12,8 @@ After setting up the internet connection, I then joined the machine to the domai
 ![image](https://user-images.githubusercontent.com/71420491/162792190-bf9120bc-0cf0-48a4-a540-3f0bce918db3.png)
 Now that the domain is set up and joined, we simply ensured that the remote management tools were installed. These can be installed by going to the Server Manager > Manage > Add Roles and Features. Under the Features section of the wizard, we installed Remote Server Administration Tools for DNS, DHCP, File Services, and AD DS and AD LDS Tools. 
 ![image](https://user-images.githubusercontent.com/71420491/162792563-88ff4812-efdb-4445-8951-c834435b784c.png)
+
+IP Address:
+
+    172.16.1.14/24
+
