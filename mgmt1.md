@@ -1,5 +1,9 @@
 # mgmt1
 
+## System Information
+
+
+The Workstation machines are running Microsoft Windows Server 2016 or later (64-bit). These are used as ADDS Servers for the environment, managed by mgmt1.
 Getting this up and running was simple, all that we had to do was join the domain, join the network, and set up remote administrative tools. Getting the machine online was easy enough, I simply set a static IP and DNS servers manually, and they look like this:
 ![image](https://user-images.githubusercontent.com/71420491/162792021-4af9d986-3767-4c35-adeb-2daa94dde514.png)
 After setting up the internet connection, I then joined the machine to the domain by going to this window and setting up the domain information with a domain admin account:
