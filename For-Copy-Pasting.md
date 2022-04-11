@@ -8,7 +8,7 @@
 | dhcp1  | 17.16.1.10  |  DHCP1  |
 | dhcp2  | 17.16.1.11  |  DHCP2 (Redundancy)  |
 | docker  | 17.16.1.5  |  Docker Application Box  |
-| [fw](https://github.com/coledavisbrand/SYS265FINAL/wiki/SYS265-Final-Project#fw)  | 17.16.1.2  |  Firewall Box  |
+| [fw](https://github.com/coledavisbrand/SYS265FINAL/wiki/fw)  | 17.16.1.2  |  Firewall Box  |
 | mgmt1  | 17.16.1.14  |  Domain Management  |
 | mgmt2  | 17.16.1.23  |  Ansible Management  |
 | util  | 17.16.1.15  |  Util  |
