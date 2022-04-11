@@ -15,5 +15,5 @@ Now that the domain is set up and joined, we simply ensured that the remote mana
 
 IP Address:
 
-    172.16.1.14/24
+* 172.16.1.14/24
 
