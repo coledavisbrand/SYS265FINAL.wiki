@@ -1,7 +1,9 @@
 # mgmt1
 
 ## System Information
+The Workstation machines are running Microsoft Windows Server 2016 or later (64-bit). This machine is responsible for acting as an interface and GUI for the DC systems.
 
+## Configuration
 
 The Workstation machines are running Microsoft Windows Server 2016 or later (64-bit). These are used as ADDS Servers for the environment, managed by mgmt1.
 Getting this up and running was simple, all that we had to do was join the domain, join the network, and set up remote administrative tools. Getting the machine online was easy enough, I simply set a static IP and DNS servers manually, and they look like this:
