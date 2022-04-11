@@ -18,7 +18,9 @@
 | [Milestone 2](https://github.com/coledavisbrand/SYS265FINAL/wiki/Milestone-2)  |  |  Milestone Deliverables|
 | [Milestone 3](https://github.com/coledavisbrand/SYS265FINAL/wiki/Milestone-3)  |  |  Milestone Deliverables|
 
-###
+
+***
+
 
 # Introduction and Networking
 | Box  | IP | Description  |
