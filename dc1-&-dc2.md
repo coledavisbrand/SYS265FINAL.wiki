@@ -4,7 +4,13 @@
 The Workstation machines are running Microsoft Windows Server 2016 or later (64-bit). These are used as ADDS Servers for the environment, managed by mgmt1.
 
 ### Configuration
-Firstly, it was necessary to create a new domain via powershell and add a domain admin user. 
+Firstly, it was necessary to create a new domain via powershell and add a domain admin user. To begin, we must install the AD-Domain-Services with the following command: `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+
+This installs the necessary components to use AD on this DC. After that is done and the machine restarts, we ran the command: `Install-ADDSForest -DomainName sys.local`
+This was to actually create the new domain named sys.local.
+
+Command for adding domain user: `New-ADUser -Name "[username]" -Accountpassword (Read-Host -AsSecureString "AccountPassword") -Enabled $true`  
+Command for adding Domain Admin: `Add-ADGroupMember -Identity "Domain Admins" -Members [username]` 
  
 
 Config was done through the use of the `sconfig` command and navigating to the **Network Settings**.  
