@@ -11,6 +11,6 @@ pfSense menu option 2 allows you to "Set interface IP address"
 **Web Configuration**  
 * From either wks1 or wks2, log into the pfSense web client. Navigate via browser to the fw LAN IP.  
 * Using the "Setup Wizard", set the domain to `sys.local`  
-* Add BOTH DNS servers for redundancy  
-Primary DNS: 172.16.1.12  
-Secondary DNS: 172.16.1.13  
+* Add DNS servers (these are WAN facing)
+Primary DNS: 8.8.8.8
+Secondary DNS: 1.1.1.1  
