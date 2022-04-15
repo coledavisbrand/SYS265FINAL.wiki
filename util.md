@@ -12,7 +12,7 @@ First, we need to add _util_ to the domain. To do this we will be using realmd a
 *To check if _util_ successfully joined the domain, run `realm list`!  
 
 Next, we must setup the _deployer_ account for future ansible use.  
-**Create User:** `adduser deployer` 
+**Create User:** `adduser deployer`  
 **Give Password:** `sudo passwd deployer`   
 **Give Permissions:** `sudo usermod -aG wheel deployer`  
 **Edit /etc/sudoers File:** `sudo vim /etc/sudoers`  
