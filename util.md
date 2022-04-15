@@ -5,6 +5,8 @@ IP: 172.16.1.15/24
 First, we need to add _util_ to the domain. To do this we will be using realmd along with some other required packages.  
   
 **Install Required Packages:** `sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`  
-**Join Domain:** `realm join --user=[YOUR DOMAIN ADMIN USER]@[YOURDOMAIN].local [YOURDOMAIN].local`  
+**Join Domain:** `realm join --user=[YOUR_DOMAIN_ADMIN_USER]@[YOURDOMAIN].local [YOUR_DOMAIN].local`  
   
 *To check if _util_ successfully joined the domain, run `realm list`!  
+
+**Test:** Log into _util_ using a domain account by entering [YOUR_DOMAIN_USER]@[YOUR_DOMAIN].local
