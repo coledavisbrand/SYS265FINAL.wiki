@@ -7,4 +7,4 @@ First, we need to add _util_ to the domain. To do this we will be using realmd a
 **Install Required Packages:** `sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`  
 **Join Domain:** `realm join --user=[YOUR DOMAIN ADMIN USER]@[YOURDOMAIN].local [YOURDOMAIN].local`  
   
-*To check if util successfully joined the domain, run `realm list`!  
+*To check if _util _successfully joined the domain, run `realm list`!  
