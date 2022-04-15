@@ -1,1 +1,2 @@
-s
+### System Information
+### Configuration
