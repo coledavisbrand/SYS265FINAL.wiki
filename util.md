@@ -14,6 +14,6 @@ First, we need to add _util_ to the domain. To do this we will be using realmd a
 Next, we must setup the _deployer_ account for future ansible use.  
 **Create User:** `adduser deployer`  
 **Edit /etc/sudoers File:** `sudo vim /etc/sudoers`  
-![image](https://user-images.githubusercontent.com/71033480/163500902-8108b271-8021-43d2-a333-19d73fd346c0.png)
+![image](https://user-images.githubusercontent.com/71033480/163500942-8ab4227b-ad41-4d27-ad74-a63a5cb347d6.png)
 
 
