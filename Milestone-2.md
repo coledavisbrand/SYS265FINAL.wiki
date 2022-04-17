@@ -1,7 +1,7 @@
 
 This GitHub wiki has the updated build documentation in order to meet the below requirements.  
 
-Video [link](https://drive.google.com/file/d/1AkquE1nRdZhSO42pZvnYzWsv9HKtiDXc/view) demonstrating:  
+Video [link]() demonstrating:  
  
 ##  Redundant Linux DHCP works  
 ![image](https://user-images.githubusercontent.com/71229951/163729595-d4703e4d-263f-4311-93aa-e52e6e02b20c.png)  
