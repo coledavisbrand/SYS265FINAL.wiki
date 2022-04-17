@@ -49,6 +49,6 @@ Secondary DNS: 172.16.1.13
 2. Then open `cmd` and type in the command `ipconfig /release` and `ipconfig /renew` on both boxes. so that it contacts the DHCP servers for a lease.       
 ![image](https://user-images.githubusercontent.com/71229951/163728785-77a73655-11d1-4dfb-b44b-f31aeb63a425.png)  
 
-3. Do this for both *wks1 and wks2**
+3. Do this for both **wks1 and wks2**
 
 
