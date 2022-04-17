@@ -4,5 +4,5 @@
 
 # Tests:  
 
-[Shown Here](https://github.com/coledavisbrand/SYS265FINAL/wiki/dhcp1-&-dhcp2#redundant-dhcp-setup)
-[and here](
+[This is the setup for redundant DHCP](https://github.com/coledavisbrand/SYS265FINAL/wiki/dhcp1-&-dhcp2#redundant-dhcp-setup)
+[And this is the test on wks1](https://github.com/coledavisbrand/SYS265FINAL/wiki/Milestone-2#redundant-linux-dhcp-works)
