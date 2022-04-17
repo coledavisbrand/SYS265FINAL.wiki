@@ -15,6 +15,8 @@ Secondary DNS: 172.16.1.13
 1. Use `nmtui` to config the network settings (IP, DNS, etc.) on both boxes and add it to the domain.
 2. Check that it can communicate with the other boxes and connect to the internet as well.  
 
+***
+
 ### General DHCP Setup (For Both Boxes)
 
 1. Use `yum install dhcp` to be able to use DHCP services and run properly  
@@ -27,7 +29,7 @@ Secondary DNS: 172.16.1.13
 
 4. Navigate to `/etc/dhcp/dhcpd.conf` and edit the configurations to suit your needs. This is where the primary and secondary boxes will be chosen. We chose dhcp1 as the primary, and dhcp2 as the secondary.   
 
-### DHCP Setup
+### Redundant DHCP Setup
 
 1. Edit the `dhcpd.conf` file and make sure that it is specific to the primary server  
 ![image](https://user-images.githubusercontent.com/71229951/163728587-49e7bf3c-12d8-4aef-99bb-b345cefefa61.png)
