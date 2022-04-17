@@ -24,9 +24,3 @@ This screenshot below shows `realm list`, which returns the domain, _sys.local_ 
 ###  MGMT02 configured  
 
 
-
-###  Documentation Updated  
-
-
-
-
