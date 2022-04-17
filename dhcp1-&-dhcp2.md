@@ -21,11 +21,8 @@ Secondary DNS: 172.16.1.13
 
 1. Use `yum install dhcp` to be able to use DHCP services and run properly  
  
-2. Use 'firewall-cmd --add-port=67/udp --permanent --zone=public` to allow the port for DHCP to open  
-![image](https://user-images.githubusercontent.com/71229951/163727434-48172cee-7e45-4de7-8587-95164d4d7d72.png)  
-![image](https://user-images.githubusercontent.com/71229951/163727412-74395dd0-35c1-4c03-b5b5-2e4cf54a9340.png)  
-
-
+2. Use 'firewall-cmd --add-port=[_PORT_]/[_PROTOCOL_]--permanent --zone=public` to allow the following ports for DHCP to open 
+![image](https://user-images.githubusercontent.com/71033480/163728933-a898f4fc-55da-407b-9826-f60e91e2507a.png)  
 3. Use the `date` command to make sure the boxes are synced as this will cause issues late if not  
 
 4. Navigate to `/etc/dhcp/dhcpd.conf` and edit the configurations to suit your needs. This is where the primary and secondary boxes will be chosen. We chose dhcp1 as the primary, and dhcp2 as the secondary.   
