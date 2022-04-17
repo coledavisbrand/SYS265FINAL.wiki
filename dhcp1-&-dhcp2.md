@@ -12,7 +12,7 @@ Secondary DNS: 172.16.1.13
 
 ### Setup
 1. Use `nmtui` to config the network settings (IP, DNS, etc.) on both boxes and add it to the domain.
-2. Check that it can communicate with the other boxes and connect to the internet as well.  
+2. Check that it can communicate with other boxes (via IP and hostname) and connect to the internet as well.  
 
 ***
 
