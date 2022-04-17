@@ -28,15 +28,15 @@ Secondary DNS: 172.16.1.13
 
 ### Redundant DHCP Setup
 
-1. Edit the `dhcpd.conf` file and make sure that it is specific to the primary server  
+1. Edit the `dhcpd.conf` file and make sure that it is specific to the **primary server**  
 ![image](https://user-images.githubusercontent.com/71229951/163728587-49e7bf3c-12d8-4aef-99bb-b345cefefa61.png)
 
  
-2. Edit the `dhcpd.conf` file and make sure that it is specific to the secondary server  
+2. Edit the `dhcpd.conf` file and make sure that it is specific to the **secondary server**  
 ![image](https://user-images.githubusercontent.com/71229951/163728635-3fb55788-ac11-4282-b810-735c72fb48bc.png)  
 
 
-3. Use `systemctl enable dhcp` and then check the status of the DHCP server on both boxes.  
+3. Use `systemctl enable dhcp` followed by `systemctl restart dhcp` **on the primary box FIRST** and then run the commands on the **secondary** box. Now  check the status of the DHCP server on both boxes, `systemctl status dhcp`.  
 ![image](https://user-images.githubusercontent.com/71229951/163728559-41433751-5b32-49be-85e2-85e6c4524a47.png)  
 ![image](https://user-images.githubusercontent.com/71229951/163728610-3327a45a-805a-4904-827a-295b0855c2a8.png)  
 
