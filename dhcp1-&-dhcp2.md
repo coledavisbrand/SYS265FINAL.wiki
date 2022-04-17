@@ -15,8 +15,6 @@ Secondary DNS: 172.16.1.13
 1. Use `nmtui` to config the network settings (IP, DNS, etc.) on both boxes and add it to the domain.
 2. Check that it can communicate with the other boxes and connect to the internet as well.  
 
-***
-
 ### General DHCP Setup (For Both Boxes)
 
 1. Use `yum install dhcp` to be able to use DHCP services and run properly  
