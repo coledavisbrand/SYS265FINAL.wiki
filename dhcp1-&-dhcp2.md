@@ -7,7 +7,6 @@
 IP Addresses: 172.16.1.10, 172.16.1.11 
 
 **DNS Servers**
-
 Primary DNS: 172.16.1.12  
 Secondary DNS: 172.16.1.13
 
