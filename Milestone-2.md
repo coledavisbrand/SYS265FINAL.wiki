@@ -15,7 +15,11 @@ _This test shows that even after turning off **dhcp1**, the DHCP server is worki
 
 ###  Util is domain joined  
 
-[Here](https://github.com/coledavisbrand/SYS265FINAL/wiki/util) is the build documentation for **util**.
+[Here](https://github.com/coledavisbrand/SYS265FINAL/wiki/util) is the build documentation for **util**.  
+
+This screenshot below shows `realm list`, which returns the domain, _sys.local_ is successfully joined.  
+![image](https://user-images.githubusercontent.com/71033480/163729694-ce49a75a-e7f2-4d8c-8879-0ae7660dbe7a.png)
+
 
 ###  MGMT02 configured  
 
