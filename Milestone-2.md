@@ -10,8 +10,9 @@ Video [link](https://drive.google.com/file/d/1AkquE1nRdZhSO42pZvnYzWsv9HKtiDXc/v
 _This test shows that even after turning off **dhcp1**, the DHCP server is working and can provide an IP for the **wks1**_
 
 ###  Ansible Controller and nodes are configured  
-
-
+![image](https://user-images.githubusercontent.com/71229951/163729713-c91c06cf-6893-4cff-a872-6843dc0e269d.png)  
+![image](https://user-images.githubusercontent.com/71229951/163729799-b79c946a-6ab2-46d2-96be-de2f242ce929.png)  
+![image](https://user-images.githubusercontent.com/71229951/163729828-86185f2c-5afc-41ab-8ef2-de99d601df7b.png)  
 
 ###  Util is domain joined  
 
