@@ -6,6 +6,7 @@ Video [link](https://drive.google.com/file/d/1AkquE1nRdZhSO42pZvnYzWsv9HKtiDXc/v
 ###  Redundant Linux DHCP works  
 ###  Ansible Controller and nodes are configured  
 ###  Util is domain joined  
+[Here](https://github.com/coledavisbrand/SYS265FINAL/wiki/util) is the build documentation for util.
 ###  MGMT02 configured  
 ###  Documentation Updated  
 
