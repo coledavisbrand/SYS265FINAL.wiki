@@ -24,8 +24,8 @@ This screenshot below shows `realm list`, which returns the domain, _sys.local_ 
 ![image](https://user-images.githubusercontent.com/71033480/163729694-ce49a75a-e7f2-4d8c-8879-0ae7660dbe7a.png)
 
 
-##  Network Diagram
-![milestone 2 netdiag](https://user-images.githubusercontent.com/71033480/163733145-384f85bc-2ca6-4d3b-8205-2beae06b24b7.png)
+##  Network Diagram  
+![Milestone 2 NetDiag](https://user-images.githubusercontent.com/71033480/163733145-384f85bc-2ca6-4d3b-8205-2beae06b24b7.png)  
 
 
 
