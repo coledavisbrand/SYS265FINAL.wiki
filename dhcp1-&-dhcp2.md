@@ -20,7 +20,7 @@ Secondary DNS: 172.16.1.13
 
 1. Use `yum install dhcp` to be able to use DHCP services and run properly  
  
-2. Use `firewall-cmd --add-port=[PORT]/[PROTOCOL] --permanent --zone=public` to allow the following ports for DHCP to open.  
+2. Use `firewall-cmd --add-port=[PORT]/[PROTOCOL] --permanent --zone=public` to allow the following ports for DHCP to open. Don't forget to reload the firewall before running the `firewall-cmd --list-all`.   
 ![image](https://user-images.githubusercontent.com/71033480/163728933-a898f4fc-55da-407b-9826-f60e91e2507a.png)  
 3. Use the `date` command to make sure the boxes are synced as this will cause issues late if not  
 
