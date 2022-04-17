@@ -16,7 +16,7 @@ _This test shows that even after turning off **dhcp1**, the DHCP server is worki
 
 _These are screenshots showing (1) the ip setup of **mgmt2** to show that it is domain joined, (2) the hosts that are listed within the `inventory.txt` file, and (3) showing the ansible folder to show that it was installed and configured in a way that allows it to work properly._ 
 
-##  Util is domain joined  
+## Util is domain joined  
 
 [Here](https://github.com/coledavisbrand/SYS265FINAL/wiki/util) is the build documentation for **util**.  
 
@@ -24,6 +24,8 @@ This screenshot below shows `realm list`, which returns the domain, _sys.local_ 
 ![image](https://user-images.githubusercontent.com/71033480/163729694-ce49a75a-e7f2-4d8c-8879-0ae7660dbe7a.png)
 
 
+##  Network Diagram
+![milestone 2 netdiag](https://user-images.githubusercontent.com/71033480/163733145-384f85bc-2ca6-4d3b-8205-2beae06b24b7.png)
 
 
 
