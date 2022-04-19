@@ -9,7 +9,7 @@ pfSense menu option 2 allows you to "Set interface IP address"
 * LAN: 172.16.1.2/24  
   
 **Web Configuration**  
-* From either wks1 or wks2, log into the pfSense web client. Navigate via browser to the fw LAN IP.  
+* From web browser on a workstation, log into the pfSense web client. Navigate via browser to the fw LAN IP.  
 * Using the "Setup Wizard", set the domain to **sys.local**  
 * Add DNS servers (these are WAN facing)  
 Primary DNS: 8.8.8.8  
