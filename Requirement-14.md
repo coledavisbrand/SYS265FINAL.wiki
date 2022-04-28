@@ -12,4 +12,8 @@ I joined the Ansible mgmt2 box to the sys.local domain through the following com
 
 To then test if mgmt2 joined successfully, I checked mgmt1 and found it in Users & Computers.
 
+I then edited sssd.conf in order to grant domain users their own home directory on mgmt2.
+![image](https://user-images.githubusercontent.com/71420491/165657939-ca2581b6-7963-4dbe-b3a4-136daf420ab9.png)
+
+
 # Test:
