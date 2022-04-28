@@ -10,4 +10,6 @@ I joined the Ansible mgmt2 box to the sys.local domain through the following com
 
 `sudo realm join sys.local -U 'sys265'`
 
+To then test if mgmt2 joined successfully, I checked mgmt1 and found it in Users & Computers.
+
 # Test:
