@@ -10,4 +10,5 @@ Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1
 3. Created a new GPO  that forces a desktop wallpaper and used the image saved earlier. 
 ![](https://cdn.discordapp.com/attachments/958752693441150978/969396926313279538/unknown.png)
 
-4. Hit apply
+4. Hit apply and reboot
+![image](https://user-images.githubusercontent.com/71229951/165868885-86bc2ab0-d753-4981-8866-b46acaba43bd.png)
