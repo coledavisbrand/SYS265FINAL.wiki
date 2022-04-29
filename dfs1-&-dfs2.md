@@ -43,5 +43,6 @@ Secondary DNS: 172.16.1.13
 2. Created a new GPO and right-clicked it, then selected "Create a GPO in this domain", and named it 'wks policy'
 
 3. Edited the settings of the GPO to allow RDP between **wks1&wks2**  
+![image] https://cdn.discordapp.com/attachments/958752693441150978/969389296291291206/unknown.png  
 
 4. Opened cmd on **wks1&wks2** and run `gpudate /force` and rebooted both machines  
