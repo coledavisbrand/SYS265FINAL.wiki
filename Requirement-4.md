@@ -3,7 +3,7 @@ Util will be a system that you can provision with a new application via MGMT2 an
 
 
 # Test:
-Firstly, we created a playbook to install a new application (net-tools and yum-utils) to the util (CentOS 7) machine. The playbook looks like this:
+Firstly, we created a playbook to upgrade existing applications and then install a new application (net-tools and yum-utils) to the util (CentOS 7) machine. The playbook looks like this:
 ![image](https://user-images.githubusercontent.com/71420491/166165274-8c2401ce-abfe-4e1c-b3ac-c1c391247c4a.png)
 
 Then we tested it out, and it installed these applications using ansible:
