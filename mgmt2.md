@@ -3,7 +3,7 @@
 MGMT2 is a virutal machine that runs Ubuntu Linux (64-bit). It is used as the second management box, and was mainly used for ansible commands.
 IP Addresses: 172.16.1.23/24 
 
-## SETUP  
+## Setup
 1. Navigate to `/etc/netplan` and enter the proper IP/domain settings (shown in picture)  
 ![image](https://user-images.githubusercontent.com/71229951/163494009-7eb2c9bc-776c-41e4-92d5-9d08f0a24541.png)
 2. Check that it can communicate with the other boxes and connect to the internet as well.  
