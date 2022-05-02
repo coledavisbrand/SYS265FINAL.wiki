@@ -1,15 +1,7 @@
-# System Information  
+## System Information  
   
 MGMT2 is a virutal machine that runs Ubuntu Linux (64-bit). It is used as the second management box, and was mainly used for ansible commands.
-
-# Configuration  
-
 IP Addresses: 172.16.1.23/24 
-
-Web Configuration  
-
-Primary DNS: 172.16.1.12  
-Secondary DNS: 172.16.1.13
 
 ## SETUP  
 1. Navigate to `/etc/netplan` and enter the proper IP/domain settings (shown in picture)  
