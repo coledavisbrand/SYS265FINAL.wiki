@@ -19,7 +19,7 @@ IP Addresses: 172.16.1.23/24
 
 3. The first step was to make the file `inventory.txt` which lists our environment's machines so that they can be utilized in ansible.   
 ![image](https://user-images.githubusercontent.com/71229951/163494498-bec8e7fa-57ec-4f88-82c8-8249f9f3811d.png)  
-4. Next, we created the RSA keypair to allow passwordless login via SSH, and gave the `NOPASSWD` permission to `Deployer`  
+4. Next, we created the RSA keypair to allow passwordless login via SSH, and gave the `NOPASSWD` permission to `deployer`  
     a. We also made sure to add a large amount of time before it expires  
 ![image](https://user-images.githubusercontent.com/71229951/163495653-a8ffc6b5-238d-49d8-a076-47f0a27f1eed.png)
   
