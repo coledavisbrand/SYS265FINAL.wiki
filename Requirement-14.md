@@ -31,3 +31,9 @@ I had to install OpenSSH on our DC1 box in order to get Ansible to cooperate wit
 
 
 # Test:
+
+After setting all that up, it was as easy as writing the playbook, without any of the weird password hashing requirements. 
+![image](https://user-images.githubusercontent.com/71420491/166203269-92c22b6b-02a4-4cd4-ad9b-9116672c8845.png)
+![image](https://user-images.githubusercontent.com/71420491/166203369-630549f8-26c3-409d-ac52-fcc23aa21514.png)
+
+
