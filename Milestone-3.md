@@ -10,7 +10,7 @@ Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)
 
 ## Ansible Services and Ansible Users
 
-Looking at Requirements [4](https://github.com/coledavisbrand/SYS265FINAL/wiki/Requirement-4) and [11](https://github.com/coledavisbrand/SYS265FINAL/wiki/Requirement-11)-14, Ansible was used to add users and services to both Windows and Linux devices. Here's a selection of screenshots showcasing Ansible in action:
+Looking at Requirements [4](https://github.com/coledavisbrand/SYS265FINAL/wiki/Requirement-4) and [11](https://github.com/coledavisbrand/SYS265FINAL/wiki/Requirement-11)-[14](https://github.com/coledavisbrand/SYS265FINAL/wiki/Requirement-14), Ansible was used to add users and services to both Windows and Linux devices. Here's a selection of screenshots showcasing Ansible in action:
 ![image](https://user-images.githubusercontent.com/71420491/166203701-f8eb842a-3383-465e-a6ce-f900a3364314.png)
 ![image](https://user-images.githubusercontent.com/71420491/166203802-c86601c0-d1f1-4bf8-8b46-1aa61cdebc12.png)
 
