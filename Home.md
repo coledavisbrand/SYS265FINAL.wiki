@@ -5,6 +5,7 @@
 | [dc2](https://github.com/coledavisbrand/SYS265FINAL/wiki/dc1-&-dc2)  | 17.16.1.13  |  DNS 2 (Redundancy)  |
 | [dfs1](https://github.com/coledavisbrand/SYS265FINAL/wiki/dfs1-&-dfs2)| 17.16.1.24  |  DFS 1  |
 | [dfs2](https://github.com/coledavisbrand/SYS265FINAL/wiki/dfs1-&-dfs2)  | 17.16.1.25  |  DFS 2 (Redundancy)  |
+| [GPO](https://github.com/coledavisbrand/SYS265FINAL/wiki/GPO)  |  |  Group Policy|
 | [dhcp1](https://github.com/coledavisbrand/SYS265FINAL/wiki/dhcp1-&-dhcp2)  | 17.16.1.10  |  DHCP1  |
 | [dhcp2](https://github.com/coledavisbrand/SYS265FINAL/wiki/dhcp1-&-dhcp2)  | 17.16.1.11  |  DHCP2 (Redundancy)  |
 | [docker](https://github.com/coledavisbrand/SYS265FINAL/wiki/docker)  | 17.16.1.5  |  Docker Application Box  |
@@ -17,6 +18,7 @@
 | [Milestone 1](https://github.com/coledavisbrand/SYS265FINAL/wiki/Milestone-1)  |  |  Milestone Deliverables|
 | [Milestone 2](https://github.com/coledavisbrand/SYS265FINAL/wiki/Milestone-2)  |  |  Milestone Deliverables|
 | [Milestone 3](https://github.com/coledavisbrand/SYS265FINAL/wiki/Milestone-3)  |  |  Milestone Deliverables|
+
 
 
 ***
