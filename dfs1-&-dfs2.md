@@ -57,7 +57,8 @@ dfs2: 172.16.1.25
 4. Opened cmd on **wks1&wks2** and run `gpudate /force` and rebooted both machines    
 ![image](https://cdn.discordapp.com/attachments/958752693441150978/969389548008259614/unknown.png)  
 5. Configure the firewall to allow RDP  
-On both wks1 and wks2:  `netsh advfirewall firewall add rule name="Inbound Rule for RDP Port 3389" dir=in action=allow protocol=TCP localport==3389`
+On both wks1 and wks2:  
+`netsh advfirewall firewall add rule name="Inbound Rule for RDP Port 3389" dir=in action=allow protocol=TCP localport==3389`
 
   
 
