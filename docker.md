@@ -21,3 +21,7 @@ install docker-compose:
 set permissions:  
 `sudo chmod +x /usr/local/bin/docker-compose`   
 * Check for successful install of docker and docker-compose
+docker:  
+`docker --version` (should return a version and build number)  
+docker-compose:  
+`docker-compose --version` (should return a version)  
