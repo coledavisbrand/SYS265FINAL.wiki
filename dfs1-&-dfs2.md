@@ -24,7 +24,7 @@ dfs2: 172.16.1.25
 ## Make a folder that will replicate
 * In the new namespace, add a new folder by clicking _New Folder_
 * Add both new shares to the folder
-* Create a replication group named [DOMAIN].local\dfsshare\[FOLDER NAME]
+* Create a replication group named [DOMAIN].local\dfsshare\\[FOLDER NAME]
 * Make sure that both DFS1 and DFS2 are in the replication group, and set the primary to be DFS1
 
 
