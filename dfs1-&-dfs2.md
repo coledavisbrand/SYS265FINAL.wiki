@@ -34,9 +34,14 @@ Secondary DNS: 172.16.1.13
 3. Moved **wks1 & wks2** to the new OU by going to the Computers option and selecting _move_  
 ![image](https://cdn.discordapp.com/attachments/958752693441150978/969385921067757598/unknown.png)
 
+
 ***
 
-## Making the GPO (Group Policy Objects)  
+### GPO Requirements  
+
+## Requirement Eight: Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.
+
+# Making the GPO (Group Policy Objects)    
 
 1. Opened up Group Policy Management Editor on **mgmt1**  
 
@@ -47,4 +52,7 @@ Secondary DNS: 172.16.1.13
 
 4. Opened cmd on **wks1&wks2** and run `gpudate /force` and rebooted both machines    
 ![image](https://cdn.discordapp.com/attachments/958752693441150978/969389548008259614/unknown.png) 
+  
+
+## Requirement Nine: Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1.  
 
