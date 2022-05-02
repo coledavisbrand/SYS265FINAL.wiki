@@ -25,4 +25,10 @@ docker:
 `docker --version` (should return a version and build number)  
 docker-compose:  
 `docker-compose --version` (should return a version)  
-### Installing
+## Installing a Python Web Application
+Run these commands to install the simple python web app and then check for successful execution:  
+`docker run -d -P training/webapp python app.py`  
+`docker images`  
+`docker ps`  
+If successful, the output should look like this:  
+
