@@ -37,9 +37,9 @@ Secondary DNS: 172.16.1.13
 
 ***
 
-## GPO Requirements  
+# GPO Requirements  
 
-# Requirement Eight: Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.
+## Requirement Eight: Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another.
 
 **Making the GPO (Group Policy Objects)**    
 
