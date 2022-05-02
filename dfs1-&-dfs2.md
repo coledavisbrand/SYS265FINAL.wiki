@@ -18,7 +18,14 @@ dfs2: 172.16.1.25
 ## Install tools and create DFS
 * Add the _DFS Management Tools_ feature and _DFS Namespace_ and _DFS Replication_ roles to MGMT1
 * Add the _DFS Replication_ server role to both DFS1 and DFS2
-
+* In DFS Management, create a new namespace and name it dfsshare
+* Local path should be C:\dfsroots\dfsshare
+* Make sure that all users have read and write permissions
+## Make a folder that will replicate
+* In the new namespace, add a new folder by clicking _New Folder_
+* Add both new shares to the folder
+* Create a replication group named [DOMAIN].local\dfsshare\[FOLDER NAME]
+* Make sure that both DFS1 and DFS2 are in the replication group, and set the primary to be DFS1
 
 
 ## Making the O.U. (Organizational Unit)
@@ -67,7 +74,7 @@ dfs2: 172.16.1.25
 
 ## Requirement Ten: Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share.  
 
-1. Open Group Manegement and edit the GPO 'wks policy' and edit settings  
+1. Open Group Management and edit the GPO 'wks policy' and edit settings  
 
 2. Edit the user profiles edit the home folder and change it to \dfs1\dfs1  
 ![](https://cdn.discordapp.com/attachments/958752693441150978/969398415098282004/unknown.png)
