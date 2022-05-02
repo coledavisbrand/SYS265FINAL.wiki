@@ -19,7 +19,7 @@
 
 # Milestones 
 
-| Box  | Description  |
+| Milestone | Description  |
 | ------------- | ------------- |
 | [Milestone 1](https://github.com/coledavisbrand/SYS265FINAL/wiki/Milestone-1)  |  Milestone Deliverables|
 | [Milestone 2](https://github.com/coledavisbrand/SYS265FINAL/wiki/Milestone-2)  |  Milestone Deliverables|
