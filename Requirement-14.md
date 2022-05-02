@@ -15,5 +15,19 @@ To then test if mgmt2 joined successfully, I checked mgmt1 and found it in Users
 I then edited sssd.conf in order to grant domain users their own home directory on mgmt2.
 ![image](https://user-images.githubusercontent.com/71420491/165657939-ca2581b6-7963-4dbe-b3a4-136daf420ab9.png)
 
+I had to install OpenSSH on our DC1 box in order to get Ansible to cooperate with it. This was done with the following commands:
+
+`Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
+
+
+`Start-Service sshd`
+
+`Set-Service -Name sshd -StartupType 'Automatic'`
+
+![image](https://user-images.githubusercontent.com/71420491/166203010-85826c56-d994-4e2c-bd4c-e17053fdfd11.png)
+![image](https://user-images.githubusercontent.com/71420491/166203052-7eaefe05-b808-4f56-9812-d546b595921b.png)
+![image](https://user-images.githubusercontent.com/71420491/166203077-b5191bcd-038a-49e7-ae0f-2e25716381ce.png)
+
+
 
 # Test:
