@@ -7,22 +7,19 @@
 IP Addresses:   
 dfs1: 172.16.1.24
 dfs2: 172.16.1.25 
+# Setup 
+## Creating a Shared folder on DFS1 and DFS2
+* Open computer management  
+* Click _Action_ then _Connect to another computer_  
+* Type dfs1  
+* Add a _New Share_  
+* Computer name is DFS1 and the folder path is C:\dfs1
+* For DFS2, repeat the above steps replacing _DFS1_ with _DFS2_  
+## Install tools and create DFS
+* Add the _DFS Management Tools_ feature and _DFS Namespace_ and _DFS Replication_ roles to MGMT1
+* Add the _DFS Replication_ server role to both DFS1 and DFS2
 
-Web Configuration  
 
-Primary DNS: 172.16.1.12  
-Secondary DNS: 172.16.1.13
-
-## SETUP  
-1. 
-
-***
-
-## Making A File Share Server
-
-1.  
-
-***
 
 ## Making the O.U. (Organizational Unit)
 
