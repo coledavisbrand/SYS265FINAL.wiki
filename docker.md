@@ -31,4 +31,4 @@ Run these commands to install the simple python web app and then check for succe
 `docker images`  
 `docker ps`  
 If successful, the output should look like this:  
-
+![image](https://user-images.githubusercontent.com/71033480/166170265-46c19e78-fea9-4206-a383-5592c768381a.png)
