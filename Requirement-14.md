@@ -1,7 +1,7 @@
 # Requirement  
 
-Here is the Ansible module for creating a Windows domain user:
-[https://docs.ansible.com/ansible/latest/collections/community/windows/win_domain_user_module.html](https://docs.ansible.com/ansible/latest/collections/community/windows/win_domain_user_module.html)
+[Here](https://docs.ansible.com/ansible/latest/collections/community/windows/win_domain_user_module.html)
+ is the Ansible module for creating a Windows domain user:
 
 I joined the Ansible mgmt2 box to the sys.local domain through the following commands:
 `apt-get install realmd`
