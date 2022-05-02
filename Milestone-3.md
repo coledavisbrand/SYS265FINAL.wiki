@@ -1,7 +1,7 @@
 
 This GitHub wiki has the updated build documentation in order to meet the below requirements.  
 
-Video [link]() demonstrating:  
+Video [link](https://drive.google.com/file/d/1tZOaQJbW5BLlQu58yLQHnKJ9mjV76ahl/view?usp=sharing) demonstrating:  
  
 ## Docker service is deployed
 Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!)  
