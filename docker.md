@@ -6,4 +6,13 @@ The docker box must be configured with docker and docker-compose to function pro
 * set the hostname and edit the _cloud.cfg_ file:  
 `sudo hostnamectl set-hostname [HOSTNAME]`  
 `sudo vi /etc/cloud/cloud.cfg` ->  `preserve hostname : true:` (by default this value is set to false)  
-
+* install docker, docker-compose and dependencies
+`sudo apt install apt-transport-https ca-certificates curl software-properties-common`  
+add the keys  
+`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`  
+add the repository
+`sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"`  
+install docker  
+`sudo apt update`  
+`apt-cache polocy docker-ce`  
+sudo apt install docker-ce`
